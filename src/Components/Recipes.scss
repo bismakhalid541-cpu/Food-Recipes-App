@@ -1,0 +1,19 @@
+.recipes{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f44336;
+    color: white;
+    &>img{
+        height: 300px;
+        width: 300px;
+    }
+    &>.heading{
+        font-weight: bold;
+    }
+    &>.instruction{
+        text-align: center;
+        width: 50%;
+    }
+}

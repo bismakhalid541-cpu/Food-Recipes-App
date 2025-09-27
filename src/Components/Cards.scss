@@ -1,0 +1,35 @@
+.Meals {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+
+    &>.img-section {
+        height: 80%;
+        background-color: #fff;
+        text-align: center;
+        padding: 15px;
+        box-shadow: 0 4px 10px silver;
+        border-radius: 10px;
+
+        >img {
+            height: 250px;
+            width: 250px;
+            margin: 10px 10px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        &>p {
+
+            font-weight: bold;
+            margin: 10px 0;
+        }
+     
+        
+
+
+
+    }
+}
